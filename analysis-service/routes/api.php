@@ -13,9 +13,5 @@ Route::post('/analisis', [AnalisisController::class, 'store']);
 Route::get('/consejos/{user_id}', [ConsejoIaController::class, 'index']);
 Route::post('/consejos', [ConsejoIaController::class, 'store']);
 
-// Alertas de gasto
-Route::get('/alertas/{user_id}', [AlertaGastoController::class, 'index']);
-Route::post('/alertas', [AlertaGastoController::class, 'store']);
-
 // Historial
 Route::get('/historial/{user_id}', [AnalisisController::class, 'historial']);

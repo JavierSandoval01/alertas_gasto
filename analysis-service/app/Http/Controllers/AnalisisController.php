@@ -5,7 +5,6 @@ namespace App\Http\Controllers;
 use App\Models\AnalisisFinanciero;
 use App\Models\AnalisisHistorial;
 use App\Models\ConsejoIa;
-use App\Models\AlertaGasto;
 use App\Services\OpenAIService;
 use Illuminate\Http\Request;
 
@@ -78,7 +77,7 @@ class AnalisisController extends Controller
             : null;
 
         // 3. Guardar snapshot en historial
-        $periodo_mes = $request->periodo_mes ?? now()->format('Y-m');
+        $periodo_mes = now()->format('Y-m');
         AnalisisHistorial::updateOrCreate(
             [
                 'user_id'    => $request->user_id,
